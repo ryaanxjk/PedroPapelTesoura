@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F0E8"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pedra, Papel e Tesoura"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="#8B7355"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Placar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#D9CDB8"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jogador"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#5C4A2A"/>
+
+            <TextView
+                android:id="@+id/tvPlacarJogador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#5C4A2A"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#5C4A2A"
+            android:layout_gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Computador"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#5C4A2A"/>
+
+            <TextView
+                android:id="@+id/tvPlacarComputador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#5C4A2A"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Botões de escolha -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Escolha sua jogada:"
+        android:textSize="16sp"
+        android:textColor="#5C4A2A"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp">
+
+        <Button
+            android:id="@+id/btnPedra"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="✊\nPedra"
+            android:textSize="14sp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#8B7355"/>
+
+        <Button
+            android:id="@+id/btnPapel"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="✋\nPapel"
+            android:textSize="14sp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#8B7355"/>
+
+        <Button
+            android:id="@+id/btnTesoura"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="✌️\nTesoura"
+            android:textSize="14sp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#8B7355"/>
+    </LinearLayout>
+
+    <!-- Jogada do computador -->
+    <TextView
+        android:id="@+id/tvJogadaComputador"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Computador: ---"
+        android:textSize="18sp"
+        android:textColor="#5C4A2A"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Faça sua escolha!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#5C4A2A"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Botões de controle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnNovaJogada"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nova Jogada"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#6B8E6B"/>
+
+        <Button
+            android:id="@+id/btnFinalizar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Finalizar Jogo"
+            android:backgroundTint="#B05050"/>
+    </LinearLayout>
+
+</LinearLayout>
